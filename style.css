@@ -14,10 +14,15 @@ body {
     border-bottom: solid black 1px;
     gap: 10px;
     align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1;
 }
 
 .navbar__s1__title {
     color: #a435f0;
+    cursor: pointer;
 }
 
 .navbar__s2 {
@@ -31,6 +36,7 @@ body {
 }
 
 .navbar__s2 input {
+    background-color: transparent;
     border: none;
     font-size: 16px;
     width: 100%;
@@ -47,6 +53,27 @@ body {
     cursor: pointer;
 }
 
+/* My learning popup*/
+.mylearning {
+    position: relative;
+}
+
+.mylearning__popup {
+    position: absolute;
+    background-color: white;
+    border: solid black 1px;
+    width: 100px;
+    top: 150%;
+    padding: 20px;
+    right: 0;
+    display: none;
+}
+
+.mylearning:hover .mylearning__popup {
+    display: block;
+}
+
+
 .categories {
     display: flex;
     padding: 10px;
@@ -62,8 +89,22 @@ body {
     cursor: pointer;
 }
 
+.sale-image {
+    position: relative;
+}
+
 .sale-image img {
     width: 100%;
+}
+
+.sale-image__offer {
+    width: 35%;
+    border: solid black 2px;
+    background-color: white;
+    padding: 2%;
+    position: absolute;
+    top: 10%;
+    left: 10%;
 }
 
 .recommended {
@@ -117,24 +158,24 @@ body {
     margin-top: 10px;
 }
 
-.footer{
+.footer {
     padding: 30px;
     background-color: black;
     color: white;
 }
 
-.footer__one{
+.footer__one {
     display: flex;
     gap: 10px;
 }
 
-.footer__one p{
+.footer__one p {
     margin: 20px;
 }
 
 
 
-.footer__two{
+.footer__two {
     margin: 20px;
     align-items: center;
     display: flex;
